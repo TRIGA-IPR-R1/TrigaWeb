@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrigaGet - Seleção de Variáveis</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 2em;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        thead th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+        td.group-cell {
+            font-weight: bold;
+            vertical-align: middle;
+            background-color: #eef;
+        }
+        td.group-cell div { /* Estilo para empilhar as checkboxes na célula de grupo */
+            padding: 4px 0;
+        }
+        input[type="checkbox"] {
+            transform: scale(1.1);
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        td > label {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Seleção de Variáveis do Reator</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Tipo</th>
+                <th>Variável</th>
+                <th>Descrição</th>
+                <th>Nome da Variável (Convertido)</th>
+                <th>Nome da Variável (Original)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="group-cell"><label><input type="checkbox" name="TIPO_STATE" value="STATE"> STATE</label></td>
+                <td><label><input type="checkbox" name="STATE_VARIAVEL" value=""> </label></td>
+                <td>Estado do PLC</td>
+                <td><label><input type="checkbox" name="STATE_NOME_CONV" value="PLC_CONV_STATE"> PLC_CONV_STATE</label></td>
+                <td><label><input type="checkbox" name="STATE_NOME_ORIG" value="PLC_ORIG_STATE"> PLC_ORIG_STATE</label></td>
+            </tr>
+            <tr>
+                <td class="group-cell" rowspan="7"><label><input type="checkbox" name="TIPO_TIME" value="TIME"> TIME</label></td>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="Y"> Y</label></td>
+                <td>Ano da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_Y"> PLC_CONV_TIME_Y</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_Y"> PLC_ORIG_TIME_Y</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="Mo"> Mo</label></td>
+                <td>Mês da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_Mo"> PLC_CONV_TIME_Mo</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_Mo"> PLC_ORIG_TIME_Mo</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="D"> D</label></td>
+                <td>Dia da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_D"> PLC_CONV_TIME_D</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_D"> PLC_ORIG_TIME_D</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="H"> H</label></td>
+                <td>Hora da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_H"> PLC_CONV_TIME_H</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_H"> PLC_ORIG_TIME_H</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="Mi"> Mi</label></td>
+                <td>Minuto da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_Mi"> PLC_CONV_TIME_Mi</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_Mi"> PLC_ORIG_TIME_Mi</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="S"> S</label></td>
+                <td>Segundo da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_S"> PLC_CONV_TIME_S</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_S"> PLC_ORIG_TIME_S</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="TIME_VARIAVEL" value="MS"> MS</label></td>
+                <td>Milissegundo da aquisição</td>
+                <td><label><input type="checkbox" name="TIME_NOME_CONV" value="PLC_CONV_TIME_MS"> PLC_CONV_TIME_MS</label></td>
+                <td><label><input type="checkbox" name="TIME_NOME_ORIG" value="PLC_ORIG_TIME_MS"> PLC_ORIG_TIME_MS</label></td>
+            </tr>
+            <tr>
+                <td class="group-cell" rowspan="19">
+                    <div>
+                        <label><input type="checkbox" name="TIPO_DATA_ORIG" value="DATA_ORIG"> DATA_ORIG</label>
+                    </div>
+                    <div>
+                        <label><input type="checkbox" name="TIPO_DATA_CONV" value="DATA_CONV"> DATA_CONV</label>
+                    </div>
+                </td>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="BarraReg"> BarraReg</label></td>
+                <td>Posição da Barra de Regulação</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_BarraReg"> PLC_CONV_BarraReg</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_BarraReg"> PLC_ORIG_BarraReg</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="BarraCon"> BarraCon</label></td>
+                <td>Posição da Barra de Controle</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_BarraCon"> PLC_CONV_BarraCon</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_BarraCon"> PLC_ORIG_BarraCon</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="BarraSeg"> BarraSeg</label></td>
+                <td>Posição da Barra de Segurança</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_BarraSeg"> PLC_CONV_BarraSeg</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_BarraSeg"> PLC_ORIG_BarraSeg</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CLogALog"> CLogALog</label></td>
+                <td>Canal Logaritico - Aquisição Logarítima</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CLogALog"> PLC_CONV_CLogALog</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CLogALog"> PLC_ORIG_CLogALog</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CLogALin"> CLogALin</label></td>
+                <td>Canal Logaritico - Aquisição Linear</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CLogALin"> PLC_CONV_CLogALin</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CLogALin"> PLC_ORIG_CLogALin</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CLogAPer"> CLogAPer</label></td>
+                <td>Canal Logarítimo - Aquisição Período</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CLogAPer"> PLC_CONV_CLogAPer</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CLogAPer"> PLC_ORIG_CLogAPer</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CParALin"> CParALin</label></td>
+                <td>Canal Partida - Aquisição Linear</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CParALin"> PLC_CONV_CParALin</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CParALin"> PLC_ORIG_CParALin</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CParALog"> CParALog</label></td>
+                <td>Canal Partida - Aquisição Log</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CParALog"> PLC_CONV_CParALog</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CParALog"> PLC_ORIG_CParALog</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CParAPer"> CParAPer</label></td>
+                <td>Canal Partida - Aquisição Período</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CParAPer"> PLC_CONV_CParAPer</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CParAPer"> PLC_ORIG_CParAPer</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CLogARea"> CLogARea</label></td>
+                <td>Canal Logarítimo - Aquisição Reativímetro</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CLogARea"> PLC_CONV_CLogARea</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CLogARea"> PLC_ORIG_CLogARea</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CLin"> CLin</label></td>
+                <td>Canal Linear</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CLin"> PLC_CONV_CLin</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CLin"> PLC_ORIG_CLin</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="CPer"> CPer</label></td>
+                <td>Canal Percentual</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_CPer"> PLC_CONV_CPer</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_CPer"> PLC_ORIG_CPer</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadAre"> SRadAre</label></td>
+                <td>Sensor Radiação Área</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadAre"> PLC_CONV_SRadAre</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadAre"> PLC_ORIG_SRadAre</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadEntPri"> SRadEntPri</label></td>
+                <td>Sensor Radiação Entrada Primário</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadEntPri"> PLC_CONV_SRadEntPri</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadEntPri"> PLC_ORIG_SRadEntPri</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadPoc"> SRadPoc</label></td>
+                <td>Sensor Radiação Poço</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadPoc"> PLC_CONV_SRadPoc</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadPoc"> PLC_ORIG_SRadPoc</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadRes"> SRadRes</label></td>
+                <td>Sensor Radiação Resinas</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadRes"> PLC_CONV_SRadRes</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadRes"> PLC_ORIG_SRadRes</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadSaiSec"> SRadSaiSec</label></td>
+                <td>Sensor Radiação Saída Secundário</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadSaiSec"> PLC_CONV_SRadSaiSec</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadSaiSec"> PLC_ORIG_SRadSaiSec</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SRadAer"> SRadAer</label></td>
+                <td>Sensor Radiação Aerossois</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SRadAer"> PLC_CONV_SRadAer</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SRadAer"> PLC_ORIG_SRadAer</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="DATA_VARIAVEL" value="SVasPri"> SVasPri</label></td>
+                <td>Sensor de Vazão do Primário</td>
+                <td><label><input type="checkbox" name="DATA_NOME_CONV" value="PLC_CONV_SVasPri"> PLC_CONV_SVasPri</label></td>
+                <td><label><input type="checkbox" name="DATA_NOME_ORIG" value="PLC_ORIG_SVasPri"> PLC_ORIG_SVasPri</label></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

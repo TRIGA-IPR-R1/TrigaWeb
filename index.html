@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Aquisição de Dados - Reator TRIGA IPR-R1</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem;
+            padding: 2.5rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .header img {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            color: #004494;
+            margin-bottom: 0.5rem;
+        }
+        p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        .opensource-mention {
+            font-weight: bold;
+            color: #28a745;
+        }
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap; /* Para telas menores */
+            margin-top: 2rem;
+        }
+        .button-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 200px;
+            background-color: #0056b3;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .button-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 86, 179, 0.3);
+        }
+        .button-link.github {
+            background-color: #333;
+        }
+        .button-link.github:hover {
+            box-shadow: 0 8px 20px rgba(51, 51, 51, 0.3);
+        }
+        .button-link span {
+            font-size: 0.9rem;
+            font-weight: normal;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <img src="/triga.svg" alt="Logo do Reator">
+        </header>
+        <h1>Reator TRIGA IPR-R1</h1>
+        <p>
+            Bem-vindo ao portal do sistema de aquisição de dados do Reator TRIGA IPR-R1, operado pelo Centro de Desenvolvimento da Tecnologia Nuclear (CDTN) em Belo Horizonte, Brasil. Este sistema permite o monitoramento e a coleta de dados dos sensores do reator em tempo real.
+        </p>
+        <p>
+            Comprometido com a transparência e a colaboração científica, este é um projeto de <strong class="opensource-mention">código livre</strong>. Todo o código-fonte, tanto do backend quanto das aplicações cliente, pode ser encontrado e utilizado livremente.
+        </p>
+        
+        <div class="button-container">
+            <a href="/viewer" class="button-link">
+                TrigaViewer
+                <span>(Visualizador Web)</span>
+            </a>
+            <a href="/get" class="button-link">
+                TrigaGet
+                <span>(Coleta de Dados Web)</span>
+            </a>
+            <a href="https://github.com/TRIGA-IPR-R1/TrigaGet" class="button-link github" target="_blank" rel="noopener noreferrer">
+                TrigaGet
+                <span>(Aplicação Python)</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

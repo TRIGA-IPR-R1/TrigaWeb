@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrigaGet - Seleção de Variáveis SPU</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 2em;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        thead th {
+            background-color: #28a745; /* Cor verde para diferenciar */
+            color: white;
+            font-weight: bold;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+        td.group-cell {
+            font-weight: bold;
+            vertical-align: middle;
+            background-color: #eef;
+        }
+        td.subgroup-cell {
+            font-style: italic;
+            vertical-align: middle;
+            background-color: #f8f9fa;
+        }
+        td.group-cell div { 
+            padding: 4px 0;
+        }
+        input[type="checkbox"] {
+            transform: scale(1.1);
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        td > label {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Seleção de Variáveis SPU (Canais A e B)</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Canal</th>
+                <th>Grupo</th>
+                <th>Variável</th>
+                <th>Descrição</th>
+                <th>Nome da Variável (Canal A)</th>
+                <th>Nome da Variável (Canal B)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="group-cell" rowspan="28">
+                    <div>
+                        <label><input type="checkbox" name="CANAL_A" value="SPU_ChA"> SPU_ChA</label>
+                    </div>
+                    <div>
+                        <label><input type="checkbox" name="CANAL_B" value="SPU_ChB"> SPU_ChB</label>
+                    </div>
+                </td>
+                <td class="subgroup-cell" rowspan="1">STATE</td>
+                <td><label><input type="checkbox" name="SPU_STATE_VARIAVEL" value=""> </label></td>
+                <td>Estado do Canal</td>
+                <td><label><input type="checkbox" name="SPU_STATE_CHA" value="SPU_CHA_STATE"> SPU_CHA_STATE</label></td>
+                <td><label><input type="checkbox" name="SPU_STATE_CHB" value="SPU_CHB_STATE"> SPU_CHB_STATE</label></td>
+            </tr>
+            <tr>
+                <td class="subgroup-cell" rowspan="7">TIME</td>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="Y"> Y</label></td>
+                <td>Ano da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_Y"> SPU_CHA_TIME_Y</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_Y"> SPU_CHB_TIME_Y</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="Mo"> Mo</label></td>
+                <td>Mês da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_Mo"> SPU_CHA_TIME_Mo</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_Mo"> SPU_CHB_TIME_Mo</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="D"> D</label></td>
+                <td>Dia da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_D"> SPU_CHA_TIME_D</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_D"> SPU_CHB_TIME_D</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="H"> H</label></td>
+                <td>Hora da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_H"> SPU_CHA_TIME_H</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_H"> SPU_CHB_TIME_H</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="Mi"> Mi</label></td>
+                <td>Minuto da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_Mi"> SPU_CHA_TIME_Mi</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_Mi"> SPU_CHB_TIME_Mi</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="S"> S</label></td>
+                <td>Segundo da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_S"> SPU_CHA_TIME_S</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_S"> SPU_CHB_TIME_S</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_TIME_VARIAVEL" value="MS"> MS</label></td>
+                <td>Milissegundo da aquisição</td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHA" value="SPU_CHA_TIME_MS"> SPU_CHA_TIME_MS</label></td>
+                <td><label><input type="checkbox" name="SPU_TIME_CHB" value="SPU_CHB_TIME_MS"> SPU_CHB_TIME_MS</label></td>
+            </tr>
+            <tr>
+                <td class="subgroup-cell" rowspan="5">DATA</td>
+                <td><label><input type="checkbox" name="SPU_DATA_VARIAVEL" value="N"> N</label></td>
+                <td>Potência</td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHA" value="SPU_CHA_N_DATA_FP"> SPU_CHA_N_DATA_FP</label></td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHB" value="SPU_CHB_N_DATA_FP"> SPU_CHB_N_DATA_FP</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_DATA_VARIAVEL" value="T"> T</label></td>
+                <td>Período</td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHA" value="SPU_CHA_T_DATA_FP"> SPU_CHA_T_DATA_FP</label></td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHB" value="SPU_CHB_T_DATA_FP"> SPU_CHB_T_DATA_FP</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_DATA_VARIAVEL" value="F1"> F1</label></td>
+                <td>Count Rate do Detector 1</td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHA" value="SPU_CHA_F1_DATA_FP"> SPU_CHA_F1_DATA_FP</label></td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHB" value="SPU_CHB_F1_DATA_FP"> SPU_CHB_F1_DATA_FP</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_DATA_VARIAVEL" value="F2"> F2</label></td>
+                <td>Count Rate do Detector 2</td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHA" value="SPU_CHA_F2_DATA_FP"> SPU_CHA_F2_DATA_FP</label></td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHB" value="SPU_CHB_F2_DATA_FP"> SPU_CHB_F2_DATA_FP</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_DATA_VARIAVEL" value="F3"> F3</label></td>
+                <td>Count Rate do Detector 3</td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHA" value="SPU_CHA_F3_DATA_FP"> SPU_CHA_F3_DATA_FP</label></td>
+                <td><label><input type="checkbox" name="SPU_DATA_CHB" value="SPU_CHB_F3_DATA_FP"> SPU_CHB_F3_DATA_FP</label></td>
+            </tr>
+            <tr>
+                <td class="subgroup-cell" rowspan="15">CONFIG</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="EMR_N_THRESHOLD"> EMR_N_THRESHOLD</label></td>
+                <td>Limiar do sinal de emergência para potência</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_EMR_N_THRESHOLD"> SPU_CHA_EMR_N_THRESHOLD</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_EMR_N_THRESHOLD"> SPU_CHB_EMR_N_THRESHOLD</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="WRN_N_THRESHOLD"> WRN_N_THRESHOLD</label></td>
+                <td>Limiar do sinal de aviso para potência</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_WRN_N_THRESHOLD"> SPU_CHA_WRN_N_THRESHOLD</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_WRN_N_THRESHOLD"> SPU_CHB_WRN_N_THRESHOLD</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="EMR_T_THRESHOLD"> EMR_T_THRESHOLD</label></td>
+                <td>Limiar do sinal de emergência para período</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_EMR_T_THRESHOLD"> SPU_CHA_EMR_T_THRESHOLD</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_EMR_T_THRESHOLD"> SPU_CHB_EMR_T_THRESHOLD</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="WRN_T_THRESHOLD"> WRN_T_THRESHOLD</label></td>
+                <td>Limiar do sinal de aviso para período</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_WRN_T_THRESHOLD"> SPU_CHA_WRN_T_THRESHOLD</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_WRN_T_THRESHOLD"> SPU_CHB_WRN_T_THRESHOLD</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="EMR_N"> EMR_N</label></td>
+                <td>Sinal de emergência para potência ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_EMR_N"> SPU_CHA_EMR_N</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_EMR_N"> SPU_CHB_EMR_N</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="WRN_N"> WRN_N</label></td>
+                <td>Sinal de aviso para potência ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_WRN_N"> SPU_CHA_WRN_N</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_WRN_N"> SPU_CHB_WRN_N</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="EMR_T"> EMR_T</label></td>
+                <td>Sinal de emergência para período ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_EMR_T"> SPU_CHA_EMR_T</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_EMR_T"> SPU_CHB_EMR_T</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="WRN_T"> WRN_T</label></td>
+                <td>Sinal de aviso para período ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_WRN_T"> SPU_CHA_WRN_T</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_WRN_T"> SPU_CHB_WRN_T</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="R1"> R1</label></td>
+                <td>Detector 1 ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_R1"> SPU_CHA_R1</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_R1"> SPU_CHB_R1</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="R2"> R2</label></td>
+                <td>Detector 2 ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_R2"> SPU_CHA_R2</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_R2"> SPU_CHB_R2</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="R3"> R3</label></td>
+                <td>Detector 3 ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_R3"> SPU_CHA_R3</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_R3"> SPU_CHB_R3</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="RDY"> RDY</label></td>
+                <td>"Pronto" ativo (sistema armado)</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_RDY"> SPU_CHA_RDY</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_RDY"> SPU_CHB_RDY</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="TEST"> TEST</label></td>
+                <td>Modo "teste" ativo</td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_TEST"> SPU_CHA_TEST</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_TEST"> SPU_CHB_TEST</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="SPU_CONFIG_VARIAVEL" value="XXXX"> XXXX</label></td>
+                <td></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHA" value="SPU_CHA_XXXX"> SPU_CHA_XXXX</label></td>
+                <td><label><input type="checkbox" name="SPU_CONFIG_CHB" value="SPU_CHB_XXXX"> SPU_CHB_XXXX</label></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
