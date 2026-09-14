@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+
+export DH_VERBOSE = 1
+
+%:
+	dh $@
+
+execute_after_dh_install:
+	install -D -m644 triga.conf debian/trigaweb/etc/apache2/sites-available/trigaweb.conf

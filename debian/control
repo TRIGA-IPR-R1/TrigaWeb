@@ -1,0 +1,21 @@
+Source: trigaweb
+Section: science
+Priority: optional
+Maintainer: Thalles Campagnani <thalles.campagnani@cdtn.br>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://github.com/TRIGA-IPR-R1/TrigaWeb
+Rules-Requires-Root: no
+
+Package: trigaweb
+Architecture: all
+Depends: apache2 (>= 2.4), ${misc:Depends}
+Recommends: trigaviewer, trigaserver
+Description: portal HTTP e proxy reverso do TRIGA IPR-R1
+ TrigaWeb e a porta 80 do sistema de aquisicao de dados do Reator
+ Nuclear TRIGA IPR-R1. Entrega o portal em / e encaminha /Viewer/ ao
+ TrigaViewer (127.0.0.1:8081) e /Docs/TrigaServer/ a documentacao do
+ TrigaServer (127.0.0.1:8080).
+ .
+ Responde em triga.cdtn.br e no endereco IP da maquina, como site
+ Apache padrao.

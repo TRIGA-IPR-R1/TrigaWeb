@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+configure)
+	if command -v a2enmod >/dev/null; then
+		a2enmod proxy proxy_http headers >/dev/null
+		a2dissite 000-default >/dev/null 2>&1 || true
+		a2ensite trigaweb >/dev/null
+	fi
+	if [ -d /run/systemd/system ]; then
+		deb-systemd-invoke try-reload-or-restart apache2.service >/dev/null 2>&1 || true
+	fi
+	;;
+esac
+
+#DEBHELPER#

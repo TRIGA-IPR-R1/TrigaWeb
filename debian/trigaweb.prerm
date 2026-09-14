@@ -1,0 +1,15 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+remove)
+	if command -v a2dissite >/dev/null; then
+		a2dissite trigaweb >/dev/null 2>&1 || true
+	fi
+	if [ -d /run/systemd/system ]; then
+		deb-systemd-invoke try-reload-or-restart apache2.service >/dev/null 2>&1 || true
+	fi
+	;;
+esac
+
+#DEBHELPER#
